@@ -9,6 +9,7 @@ export interface Service {
     description?: string;
     
     // página completa
+    slug?: string;
     shortDescription?: string;
     fullDescription?: string;
     features?: string[];

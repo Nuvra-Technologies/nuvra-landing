@@ -17,7 +17,7 @@ export default function QuienesSomosContent() {
                     </FadeIn>
 
                     <FadeIn delay={0.1}>
-                        <p className="mt-6 text-neutral-400 text-lg leading-relaxed">
+                        <p className="mt-6 text-neutral-600 text-lg leading-relaxed">
                             En Nuvra Technologies somos un equipo de desarrolladores formados en la
                             UTN Tucumán, especializados en software a medida para pequeñas y medianas
                             empresas que necesitan ordenar procesos, optimizar recursos y crecer
@@ -26,7 +26,7 @@ export default function QuienesSomosContent() {
                     </FadeIn>
 
                     <FadeIn delay={0.15}>
-                        <p className="mt-6 text-neutral-400 text-lg leading-relaxed">
+                        <p className="mt-6 text-neutral-600 text-lg leading-relaxed">
                             No creemos en soluciones genéricas. Analizamos cada negocio,
                             entendemos su operación y desarrollamos sistemas y plataformas web
                             que acompañen el crecimiento de forma sostenible.
@@ -38,7 +38,7 @@ export default function QuienesSomosContent() {
                 <FadeIn delay={0.2}>
                     <div className="relative mx-auto w-full max-w-4xl rounded-3xl overflow-hidden aspect-[4/3] bg-neutral-900">
                         <Image
-                            src="/images/members/working.png"
+                            src="/images/members/working.webp"
                             alt="Equipo Nuvra trabajando en desarrollo de software"
                             fill
                             className="object-cover"
@@ -56,7 +56,7 @@ export default function QuienesSomosContent() {
                     </FadeIn>
 
                     <FadeIn delay={0.1}>
-                        <p className="mt-6 text-neutral-400 text-lg leading-relaxed">
+                        <p className="mt-6 text-neutral-600 text-lg leading-relaxed">
                             Nuestro enfoque combina tecnología, diseño y entendimiento del negocio.
                             Cada proyecto comienza con análisis real del problema y termina con
                             una solución clara, escalable y fácil de usar.
@@ -64,7 +64,7 @@ export default function QuienesSomosContent() {
                     </FadeIn>
 
                     <FadeIn delay={0.15}>
-                        <p className="mt-6 text-neutral-400 text-lg leading-relaxed">
+                        <p className="mt-6 text-neutral-600 text-lg leading-relaxed">
                             Priorizamos la claridad, la comunicación directa y los procesos
                             transparentes para que cada cliente tenga control total sobre su proyecto.
                         </p>
@@ -85,7 +85,7 @@ export default function QuienesSomosContent() {
                                 <h3 className="font-semibold text-lg">
                                     Claridad antes que complejidad
                                 </h3>
-                                <p className="text-neutral-400 mt-2 leading-relaxed">
+                                <p className="text-neutral-600 mt-2 leading-relaxed">
                                     Diseñamos soluciones simples de usar, mantenibles y pensadas
                                     para evolucionar con el negocio.
                                 </p>
@@ -97,7 +97,7 @@ export default function QuienesSomosContent() {
                                 <h3 className="font-semibold text-lg">
                                     Tecnología con propósito
                                 </h3>
-                                <p className="text-neutral-400 mt-2 leading-relaxed">
+                                <p className="text-neutral-600 mt-2 leading-relaxed">
                                     Cada línea de código debe resolver un problema real
                                     y aportar valor medible.
                                 </p>
@@ -109,7 +109,7 @@ export default function QuienesSomosContent() {
                                 <h3 className="font-semibold text-lg">
                                     Relaciones a largo plazo
                                 </h3>
-                                <p className="text-neutral-400 mt-2 leading-relaxed">
+                                <p className="text-neutral-600 mt-2 leading-relaxed">
                                     Buscamos acompañar el crecimiento de nuestros clientes
                                     en el tiempo, no solo entregar un proyecto.
                                 </p>
@@ -121,7 +121,7 @@ export default function QuienesSomosContent() {
                 {/* CIERRE */}
                 <FadeIn delay={0.25}>
                     <div className="mt-12 text-center max-w-3xl mx-auto">
-                        <p className="text-neutral-400 text-lg leading-relaxed">
+                        <p className="text-neutral-600 text-lg leading-relaxed">
                             Creemos que la tecnología bien aplicada puede transformar
                             la forma en que una empresa trabaja, toma decisiones y crece.
                         </p>

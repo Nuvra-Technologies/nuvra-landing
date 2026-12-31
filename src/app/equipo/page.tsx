@@ -2,9 +2,9 @@ import { createMetadata } from "@/lib/seo";
 import EquipoContent from "@/sections/equipo/EquipoContent";
 
 export const metadata = createMetadata({
-    title: "Nuestro equipo | Nuvra",
+    title: "Nuestro equipo | Nuvra Technologies",
     description:
-        "Conocé al equipo detrás de Tu Startup: profesionales apasionados por la tecnología y el diseño.",
+        "Conocé al equipo de Nuvra Technologies: desarrolladores de software a medida en Tucumán, Argentina.",
     path: "/equipo"
 });
 

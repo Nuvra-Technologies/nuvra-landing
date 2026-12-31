@@ -1,15 +1,23 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { Menu, X } from "lucide-react";
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   return (
-    <header className="fixed top-0 left-0 w-full z-50 bg-white/80 backdrop-blur border-b border-gray-200">
+    <header className={`fixed top-0 left-0 w-full z-50 backdrop-blur-md border-b transition-[background-color,border-color,box-shadow] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${scrolled ? "bg-white/85 border-gray-200 shadow-[0_8px_30px_-12px_rgba(41,40,94,0.18)]" : "bg-white/60 border-transparent"}`}>
       <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
         {/* Logo */}
@@ -32,23 +40,25 @@ export default function Navbar() {
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center gap-8 text-sm font-medium">
-          <Link href="/">Inicio</Link>
-          <Link href="/servicios">Servicios</Link>
-          <Link href="/proyectos">Proyectos</Link>
-          <Link href="/quienes-somos">Nosotros</Link>
+          <Link href="/" className="nav-link">Inicio</Link>
+          <Link href="/servicios" className="nav-link">Servicios</Link>
+          <Link href="/proyectos" className="nav-link">Proyectos</Link>
+          <Link href="/quienes-somos" className="nav-link">Nosotros</Link>
         </nav>
 
         {/* Desktop CTA */}
         <Link
           href="/contacto"
-          className="hidden md:inline-flex items-center rounded-full bg-gradient-to-r from-[#29285e] to-[#156bb3] px-5 py-2 text-sm font-semibold text-white transition"
+          className="hidden md:inline-flex items-center rounded-full bg-gradient-to-r from-[#29285e] to-[#156bb3] px-5 py-2 text-sm font-semibold text-white transition btn-shine"
         >
-          Hablemos
+          Pedí presupuesto
         </Link>
 
         {/* Mobile Button */}
         <button
           onClick={() => setOpen(!open)}
+          aria-label={open ? "Cerrar menú" : "Abrir menú"}
+          aria-expanded={open}
           className="md:hidden"
         >
           {open ? <X size={26} /> : <Menu size={26} />}
@@ -95,9 +105,9 @@ export default function Navbar() {
             <Link
               href="/contacto"
               onClick={() => setOpen(false)}
-              className="mt-4 rounded-full bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white text-center font-semibold"
+              className="mt-4 rounded-full bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white text-center font-semibold btn-shine"
             >
-              Hablemos
+              Pedí presupuesto
             </Link>
       
           </div>

@@ -3,9 +3,9 @@ import ServiciosContent from "@/sections/servicios/ServiciosContent";
 import { generateServicesSchema } from "@/lib/servicesSchema";
 
 export const metadata = createMetadata({
-  title: "Servicios de desarrollo web y software a medida | Nuvra",
+  title: "Desarrollo web y software a medida en Tucumán | Nuvra Technologies",
   description:
-    "Desarrollamos sistemas a medida, landing pages y soluciones web pensadas para acompañar el crecimiento de tu negocio.",
+    "Sistemas a medida, webs institucionales, landing pages, tiendas online y automatizaciones para pymes de Tucumán y todo Argentina.",
   path: "/servicios",
 });
 

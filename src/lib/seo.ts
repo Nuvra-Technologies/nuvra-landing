@@ -20,6 +20,7 @@ export function createMetadata({
 }): Metadata {
     const url = `${SITE_URL}${path}`;
     const imageUrl = `${SITE_URL}${image}`;
+    const isDefaultImage = image === DEFAULT_OG_IMAGE;
 
     return {
         title,
@@ -40,8 +41,7 @@ export function createMetadata({
             images: [
                 {
                     url: imageUrl,
-                    width: 1200,
-                    height: 630,
+                    ...(isDefaultImage && { width: 1200, height: 630 }),
                     alt: title,
                 },
             ],

@@ -1,4 +1,5 @@
 import FadeIn from "@/components/motion/FadeIn";
+import Link from "next/link";
 import { servicesFull } from "@/data/services";
 
 export default function ServiciosContent() {
@@ -10,14 +11,14 @@ export default function ServiciosContent() {
         {/* HERO */}
         <div className="max-w-3xl">
           <FadeIn>
-            <h3 className="font-semibold bg-gradient-to-r from-[#29285e] to-[#156bb3] bg-clip-text text-transparent">
+            <p className="eyebrow">
               SERVICIOS
-            </h3>
+            </p>
           </FadeIn>
 
           <FadeIn delay={0.1}>
             <h1 className="text-4xl md:text-5xl font-semibold leading-tight mt-2">
-              Servicios de desarrollo de software y sistemas web en Argentina
+              Servicios de desarrollo de software y sistemas web en Tucumán y Argentina
             </h1>
           </FadeIn>
 
@@ -44,7 +45,9 @@ export default function ServiciosContent() {
                   </span>
 
                   <h2 className="text-3xl font-semibold mt-3">
-                    {service.title}
+                    <Link href={`/servicios/${service.slug}`} className="hover:text-[#156bb3] transition">
+                      {service.title}
+                    </Link>
                   </h2>
 
                   <p className="mt-6 text-neutral-500 leading-relaxed">
@@ -58,10 +61,17 @@ export default function ServiciosContent() {
                       </li>
                     ))}
                   </ul>
+
+                  <Link
+                    href={`/servicios/${service.slug}`}
+                    className="mt-8 inline-block font-medium text-[#156bb3] hover:underline"
+                  >
+                    Ver más sobre {service.title.toLowerCase()} →
+                  </Link>
                 </div>
 
                 {/* CARD */}
-                <div className="relative rounded-2xl border border-neutral-200 bg-neutral-50/70 backdrop-blur p-8 shadow-sm overflow-hidden">
+                <div className="relative rounded-2xl border border-neutral-200 bg-neutral-50 p-8 shadow-sm overflow-hidden">
 
                   {/* icono decorativo fondo */}
                   <service.icon
@@ -136,12 +146,12 @@ export default function ServiciosContent() {
               Contanos tu idea y te enviamos un presupuesto sin compromiso.
             </p>
 
-            <a
+            <Link
               href="/contacto"
-              className="inline-block mt-8 px-8 py-4 rounded-xl bg-gradient-to-r from-[#29285e] to-[#156bb3] text-white font-medium shadow-lg hover:scale-[1.02] transition"
+              className="inline-block mt-8 px-8 py-4 rounded-xl bg-gradient-to-r from-[#29285e] to-[#156bb3] text-white font-medium shadow-lg hover:scale-[1.02] transition btn-shine"
             >
-              Solicitar presupuesto
-            </a>
+              Pedí tu presupuesto gratis
+            </Link>
           </div>
         </FadeIn>
 

@@ -2,15 +2,15 @@ import type { Metadata } from "next";
 import "./globals.css";
 import Footer from "@/components/layout/Footer";
 import Navbar from "@/components/layout/Navbar";
+import WhatsAppButton from "@/components/layout/WhatsAppButton";
 import { Plus_Jakarta_Sans, Inter } from "next/font/google";
-import Script from "next/script";
 
 import { createMetadata } from "@/lib/seo";
 import { generateOrganizationSchema } from "@/lib/schema/organization";
 import { generateWebsiteSchema } from "@/lib/schema/website";
 
 export const metadata: Metadata = createMetadata({
-  title: "Nuvra Technologies | Desarrollo de Software en Argentina",
+  title: "Nuvra Technologies | Desarrollo de Software en Tucumán, Argentina",
   description:
     "Desarrollamos software a medida, sistemas web y soluciones digitales escalables para empresas en Argentina.",
   path: "/",
@@ -39,7 +39,7 @@ export default function RootLayout({
         className={`${jakarta.variable} ${inter.variable} bg-white text-gray-900 antialiased`}
       >
         {/* Organization Schema */}
-        <Script
+        <script
           id="organization-schema"
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -48,7 +48,7 @@ export default function RootLayout({
         />
 
         {/* Website Schema */}
-        <Script
+        <script
           id="website-schema"
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -56,9 +56,11 @@ export default function RootLayout({
           }}
         />
 
+        <div aria-hidden className="scroll-progress" />
         <Navbar />
         <main>{children}</main>
         <Footer />
+        <WhatsAppButton />
       </body>
     </html>
   );

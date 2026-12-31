@@ -66,7 +66,7 @@ export default function TrabajosCarousel() {
       <div className="container mx-auto px-6 lg:px-0 max-w-6xl">
         {/* Header */}
         <div className="max-w-3xl mb-16">
-          <p className="font-semibold bg-gradient-to-r from-[#29285e] to-[#156bb3] bg-clip-text text-transparent">
+          <p className="eyebrow">
             PROYECTOS
           </p>
 

@@ -117,7 +117,7 @@ export default function FAQFull() {
 
                         <a
                             href="/contacto"
-                            className="inline-block rounded-lg bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white font-medium"
+                            className="inline-block rounded-lg bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white font-medium btn-shine"
                         >
                             ¿Tenés otra pregunta? Hablemos
                         </a>
