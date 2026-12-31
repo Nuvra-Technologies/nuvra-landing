@@ -105,15 +105,15 @@ export default function ServiciosPreview() {
   return (
     <section className="relative py-32 bg-white">
       <div className="container mx-auto px-6 lg:px-0 max-w-6xl">
-        <motion.h3
+        <motion.p
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="font-semibold bg-gradient-to-r from-[#29285e] to-[#156bb3] bg-clip-text text-transparent"
+          className="eyebrow"
         >
           SERVICIOS
-        </motion.h3>
+        </motion.p>
 
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
@@ -141,7 +141,7 @@ export default function ServiciosPreview() {
         >
           <Link
             href="/servicios"
-            className="inline-flex items-center gap-3 rounded-lg bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white font-medium shadow-lg hover:shadow-xl transition"
+            className="inline-flex items-center gap-3 rounded-lg bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white font-medium shadow-lg hover:shadow-xl transition btn-shine"
           >
             Ver todos los servicios
             <ArrowRight className="w-4 h-4" />

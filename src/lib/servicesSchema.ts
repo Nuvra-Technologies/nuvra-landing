@@ -1,96 +1,43 @@
+import { servicesFull } from "@/data/services";
+
+const SITE_URL = "https://nuvratg.com";
+
+const areaServed = [
+    { "@type": "AdministrativeArea", name: "Tucumán" },
+    { "@type": "Country", name: "Argentina" },
+];
+
 export function generateServicesSchema() {
     return {
         "@context": "https://schema.org",
         "@type": "ProfessionalService",
-        "@id": "https://nuvratg.com/#services",
+        "@id": `${SITE_URL}/#services`,
         name: "Nuvra Technologies",
-        url: "https://nuvratg.com",
+        url: SITE_URL,
+        image: `${SITE_URL}/og/og-image.png`,
+        telephone: "+5493816709781",
+        address: {
+            "@type": "PostalAddress",
+            addressLocality: "San Miguel de Tucumán",
+            addressRegion: "Tucumán",
+            addressCountry: "AR",
+        },
         description:
-            "Agencia de desarrollo web y software a medida que ayuda a pymes a digitalizar procesos, automatizar tareas y vender online.",
-        areaServed: {
-            "@type": "Country",
-            name: "Argentina"
-        },
-        provider: {
-            "@type": "Organization",
-            name: "Nuvra Technologies",
-            url: "https://nuvratg.com"
-        },
+            "Empresa de desarrollo web y software a medida en Tucumán que ayuda a pymes de Argentina a digitalizar procesos, automatizar tareas y vender online.",
+        areaServed,
         hasOfferCatalog: {
             "@type": "OfferCatalog",
             name: "Servicios de desarrollo web y software",
-            itemListElement: [
-                {
+            itemListElement: servicesFull.map((s) => ({
+                "@type": "Offer",
+                itemOffered: {
                     "@type": "Service",
-                    name: "Software a medida",
-                    description:
-                        "Desarrollo de sistemas personalizados para automatizar procesos empresariales.",
-                    areaServed: {
-                        "@type": "Country",
-                        "name": "Argentina"
-                    }
+                    name: s.title,
+                    description: s.fullDescription,
+                    url: `${SITE_URL}/servicios/${s.slug}`,
+                    areaServed,
                 },
-                {
-                    "@type": "Service",
-                    name: "Web institucional",
-                    description:
-                        "Sitios web profesionales optimizados para presencia online y generación de confianza.",
-                    areaServed: {
-                        "@type": "Country",
-                        "name": "Argentina"
-                    }
-                },
-                {
-                    "@type": "Service",
-                    name: "Landing pages",
-                    description:
-                        "Páginas optimizadas para conversión y captación de leads.",
-                    areaServed: {
-                        "@type": "Country",
-                        "name": "Argentina"
-                    }
-                },
-                {
-                    "@type": "Service",
-                    name: "Tiendas online",
-                    description:
-                        "Desarrollo de e-commerce integrados con pagos y gestión de productos.",
-                    areaServed: {
-                        "@type": "Country",
-                        "name": "Argentina"
-                    }
-                },
-                {
-                    "@type": "Service",
-                    name: "Integraciones y automatización",
-                    description:
-                        "Conexión entre sistemas y automatización de procesos empresariales.",
-                    areaServed: {
-                        "@type": "Country",
-                        "name": "Argentina"
-                    }
-                },
-                {
-                    "@type": "Service",
-                    name: "Optimización de performance",
-                    description:
-                        "Auditoría y mejora de velocidad, seguridad y estabilidad de sistemas existentes.",
-                    areaServed: {
-                        "@type": "Country",
-                        "name": "Argentina"
-                    }
-                },
-                {
-                    "@type": "Service",
-                    name: "Mantenimiento mensual",
-                    description:
-                        "Soporte continuo, actualizaciones y backups para proyectos activos.",
-                    areaServed: {
-                        "@type": "Country",
-                        "name": "Argentina"
-                    }
-                },
-            ],
+            })),
         },
     };
 }

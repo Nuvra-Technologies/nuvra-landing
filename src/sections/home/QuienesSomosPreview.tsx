@@ -8,9 +8,9 @@ export default function QuienesSomosPreview() {
       <div className="container mx-auto px-6 lg:px-0 max-w-6xl flex flex-col gap-12">
         {/* Título */}
         <FadeIn>
-          <h3 className="font-semibold bg-gradient-to-r from-[#29285e] to-[#156bb3] bg-clip-text text-transparent">
+          <p className="eyebrow">
             ¿QUIÉNES SOMOS?
-          </h3>
+          </p>
           <h2 className="text-3xl md:text-4xl font-semibold">
             Software a medida desarrollado en Tucumán
             <span className="block">
@@ -25,7 +25,7 @@ export default function QuienesSomosPreview() {
           <FadeIn>
             <div className="relative w-full aspect-[3/2] md:aspect-[5/3] rounded-3xl overflow-hidden bg-neutral-800">
               <Image
-                src="/images/members/team-picture.jpg"
+                src="/images/members/team-picture.webp"
                 alt="Imagen del equipo Nuvra"
                 fill
                 className="object-cover object-[center_20%]"
@@ -53,7 +53,7 @@ export default function QuienesSomosPreview() {
 
               <Link
                 href="/quienes-somos"
-                className="inline-block mt-6 rounded-lg bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white font-medium"
+                className="inline-block mt-6 rounded-lg bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white font-medium btn-shine"
               >
                 Conocé más sobre nosotros
               </Link>

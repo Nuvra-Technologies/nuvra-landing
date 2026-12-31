@@ -82,7 +82,7 @@ export const faqFull: FAQ[] = [
         category: "Soporte",
         question: "¿Cómo puedo solicitar un presupuesto para un sistema de gestión a medida?",
         answer:
-            "Podés contactarnos mediante el formulario o correo. Coordinamos una reunión inicial para entender tu proyecto y enviarte un presupuesto detallado.",
+            "Podés contactarnos por WhatsApp. Coordinamos una reunión inicial para entender tu proyecto y enviarte un presupuesto detallado.",
     },
     {
         category: "Tecnología",

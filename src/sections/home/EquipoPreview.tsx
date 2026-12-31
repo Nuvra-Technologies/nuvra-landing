@@ -10,9 +10,9 @@ export default function EquipoPreview() {
         {/* Header */}
         <div className="max-w-2xl">
           <FadeIn>
-            <h3 className="font-semibold bg-gradient-to-r from-[#29285e] to-[#156bb3] bg-clip-text text-transparent">
+            <p className="eyebrow">
               NUESTRO EQUIPO
-            </h3>
+            </p>
           </FadeIn>
 
           <FadeIn delay={0.1}>
@@ -22,7 +22,7 @@ export default function EquipoPreview() {
           </FadeIn>
 
           <FadeIn delay={0.2}>
-            <p className="mt-6 text-neutral-400 text-lg leading-relaxed">
+            <p className="mt-6 text-neutral-600 text-lg leading-relaxed">
               Un equipo comprometido con el éxito de tu proyecto.
             </p>
           </FadeIn>
@@ -66,7 +66,7 @@ export default function EquipoPreview() {
           <div>
             <Link
               href="/equipo"
-              className="inline-block rounded-lg bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white font-medium"
+              className="inline-block rounded-lg bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white font-medium btn-shine"
             >
               Conocé al equipo completo
             </Link>

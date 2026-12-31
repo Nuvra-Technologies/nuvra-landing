@@ -9,7 +9,7 @@ export default function ProyectosSection() {
           
           {/* Header */}
           <div className="max-w-3xl mb-20">
-            <p className="font-semibold bg-gradient-to-r from-[#29285e] to-[#156bb3] bg-clip-text text-transparent">
+            <p className="eyebrow">
               CASOS DE ESTUDIO
             </p>
     

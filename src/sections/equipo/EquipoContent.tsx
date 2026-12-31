@@ -12,9 +12,9 @@ export default function EquipoContent() {
         <div className="grid lg:grid-cols-2 items-center gap-12">
           <div>
             <FadeIn>
-              <h3 className="font-semibold bg-gradient-to-r from-[#29285e] to-[#156bb3] bg-clip-text text-transparent">
+              <p className="eyebrow">
                 NUESTRO EQUIPO
-              </h3>
+              </p>
             </FadeIn>
 
             <FadeIn delay={0.1}>
@@ -34,7 +34,7 @@ export default function EquipoContent() {
           <FadeIn delay={0.3}>
             <div className="relative w-full h-80 lg:h-96 rounded-2xl overflow-hidden shadow-lg">
               <Image
-                src="/images/card-background.jpg"
+                src="/images/card-background.webp"
                 alt="Equipo"
                 fill
                 className="object-cover"
@@ -47,7 +47,7 @@ export default function EquipoContent() {
         <div className="grid md:grid-cols-3 gap-12">
           {team.map((member, index) => (
             <FadeIn key={member.id} delay={index * 0.05}>
-              <div className="relative rounded-2xl border border-neutral-200 bg-neutral-50/70 backdrop-blur p-8 shadow-sm flex flex-col items-center text-center hover:scale-[1.03] hover:shadow-xl transition-transform duration-300">
+              <div className="relative rounded-2xl border border-neutral-200 bg-neutral-50 p-8 shadow-sm flex flex-col items-center text-center hover:scale-[1.03] hover:shadow-xl transition-transform duration-300">
                 {/* círculo decorativo de fondo con color dinámico */}
                 <div
                   className="absolute -right-8 -bottom-8 w-40 h-40 rounded-full opacity-10 pointer-events-none"

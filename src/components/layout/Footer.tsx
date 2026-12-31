@@ -1,12 +1,12 @@
-"use client";
-
 import Link from "next/link";
 import Image from "next/image";
+import { servicesFull } from "@/data/services";
+import { WHATSAPP_URL } from "@/lib/whatsapp";
 
 export default function Footer() {
   return (
     <footer className="bg-white border-t border-gray-200 mt-32">
-      <div className="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-3 gap-16">
+      <div className="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 md:grid-cols-4 gap-16">
         {/* Marca */}
         <div className="flex flex-col gap-6 max-w-sm">
           <Link
@@ -23,12 +23,29 @@ export default function Footer() {
           </Link>
 
           <p className="text-neutral-600 text-sm leading-relaxed">
-            Startup tecnológica especializada en desarrollo de software a medida
-            para pymes argentinas que buscan digitalizar procesos y crecer con
+            Estudio de desarrollo de software a medida en Tucumán. Ayudamos a
+            pymes de todo Argentina a digitalizar procesos y crecer con
             herramientas claras y escalables.
           </p>
 
           <p className="text-neutral-400 text-xs">Tucumán, Argentina</p>
+        </div>
+
+        {/* Servicios */}
+        <div className="flex flex-col gap-4">
+          <h4 className="text-sm font-semibold text-neutral-900 uppercase tracking-wide">
+            Servicios
+          </h4>
+
+          {servicesFull.slice(0, 5).map((s) => (
+            <Link
+              key={s.slug}
+              href={`/servicios/${s.slug}`}
+              className="text-neutral-600 hover:text-neutral-900 text-sm"
+            >
+              {s.title}
+            </Link>
+          ))}
         </div>
 
         {/* Navegación */}
@@ -38,10 +55,10 @@ export default function Footer() {
           </h4>
 
           <Link
-            href="/servicios"
+            href="/proyectos"
             className="text-neutral-600 hover:text-neutral-900 text-sm"
           >
-            Servicios
+            Proyectos
           </Link>
 
           <Link
@@ -76,14 +93,16 @@ export default function Footer() {
             href="/contacto"
             className="text-neutral-600 hover:text-neutral-900 text-sm"
           >
-            Hablemos
+            Pedí tu presupuesto
           </Link>
 
           <a
-            href="mailto:contacto@nuvratg.com"
+            href={WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="text-neutral-600 hover:text-neutral-900 text-sm"
           >
-            contacto@nuvratg.com
+            WhatsApp
           </a>
         </div>
       </div>

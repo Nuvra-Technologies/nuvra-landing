@@ -16,9 +16,9 @@ export default function FAQPreview() {
         {/* Header */}
         <div className="max-w-6xl">
           <FadeIn>
-            <h3 className="font-semibold bg-gradient-to-r from-[#29285e] to-[#156bb3] bg-clip-text text-transparent">
+            <p className="eyebrow">
               FAQ
-            </h3>
+            </p>
           </FadeIn>
 
           <FadeIn delay={0.1}>
@@ -28,7 +28,7 @@ export default function FAQPreview() {
           </FadeIn>
 
           <FadeIn delay={0.2}>
-            <p className="mt-6 text-neutral-400 text-lg leading-relaxed">
+            <p className="mt-6 text-neutral-600 text-lg leading-relaxed">
               Estas son las dudas más comunes que tienen las empresas antes de
               comenzar a trabajar con nosotros.
             </p>
@@ -42,7 +42,7 @@ export default function FAQPreview() {
 
             return (
               <FadeIn key={faq.question} delay={i * 0.05}>
-                <div className="group rounded-2xl border border-neutral-200 bg-neutral-50/60 backdrop-blur transition hover:shadow-lg">
+                <div className="group rounded-2xl border border-neutral-200 bg-neutral-50 transition hover:shadow-lg">
                   <button
                     type="button"
                     onClick={() => setOpen(isOpen ? null : i)}
@@ -103,7 +103,7 @@ export default function FAQPreview() {
           <div>
             <Link
               href="/faq"
-              className="inline-block rounded-lg bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white font-medium shadow-lg hover:shadow-xl transition"
+              className="inline-block rounded-lg bg-gradient-to-r from-[#29285e] to-[#156bb3] px-6 py-3 text-white font-medium shadow-lg hover:shadow-xl transition btn-shine"
             >
               Tengo más preguntas
             </Link>

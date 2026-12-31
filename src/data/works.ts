@@ -10,8 +10,8 @@ export const trabajos: Works[] = [
         descripcion:
             "Diseño y desarrollo de landing institucional para empresa canadiense del sector commodities, optimizada para performance, claridad estratégica y posicionamiento internacional.",
         
-        imagen: "/images/works/mockup-hero-plex.png",
-        mockupSlug: "/images/works/mockup-slug-plex.png",
+        imagen: "/images/works/mockup-plex.webp",
+        mockupSlug: "/images/works/mockup-plex.webp",
         url: "https://plexcommodities.com",
         
         año: "2026",
@@ -58,8 +58,8 @@ export const trabajos: Works[] = [
         descripcion:
             "Desarrollo integral de presencia digital y software interno personalizado para gestión operativa, presupuestos, stock y clientes.",
 
-        imagen: "/images/works/mockup-dash-mfc.png",
-        mockupSlug: "/images/works/mockup-slug-mfc.png",
+        imagen: "/images/works/mockup-dash-mfc.webp",
+        mockupSlug: "/images/works/mockup-slug-mfc.webp",
 
         año: "2025",
         cliente: "MFC Detailing Service",
@@ -106,8 +106,8 @@ export const trabajos: Works[] = [
         descripcion:
             "Diseño y desarrollo de landing institucional para centro médico de Tucumán, orientada a generar confianza, facilitar el acceso a turnos, presentar sus especialidades y potenciar el alquiler de consultorios.",
 
-        imagen: "/images/works/mockup-hero-cmv.png",
-        mockupSlug: "/images/works/mockup-slug-cmv.png",
+        imagen: "/images/works/mockup-cmv.webp",
+        mockupSlug: "/images/works/mockup-cmv.webp",
         url: "https://www.cmvcorazondejesus.com/",
 
         año: "2026",
@@ -152,6 +152,52 @@ export const trabajos: Works[] = [
             "Promoción del alquiler de consultorios",
             "Optimización técnica orientada a SEO y performance",
             "Mejora de accesibilidad y experiencia responsive",
+        ],
+    },
+    {
+        id: 4,
+        slug: "santucho-producciones",
+        titulo: "Santucho Producciones",
+        categoria: "Landing de servicios",
+
+        descripcion:
+            "Diseño y desarrollo de landing para productora de eventos con más de 6 años de experiencia, orientada a presentar sus servicios técnicos y generar pedidos de presupuesto.",
+
+        imagen: "/images/works/mockup-santucho.webp",
+        mockupSlug: "/images/works/mockup-santucho.webp",
+        url: "https://www.santuchoproducciones.com/",
+
+        año: "2026",
+        cliente: "Santucho Producciones",
+        industria: "Eventos / Producción audiovisual",
+
+        servicios: [
+            "UX/UI Design",
+            "Desarrollo Frontend",
+            "SEO técnico",
+            "Responsive Design",
+        ],
+
+        tecnologias: [
+            "Next.js",
+            "TypeScript",
+            "Tailwind CSS",
+            "Vercel",
+        ],
+
+        desafio:
+            "La productora trabaja en eventos de 5 provincias, pero no tenía un sitio que mostrara la escala de su trabajo ni un canal claro para recibir pedidos de presupuesto.",
+
+        solucion:
+            "Se desarrolló una landing de estética oscura e impacto visual, con foco en fotos reales de eventos, presentación de servicios (sonido, iluminación, pantallas LED, proyección y estructuras), galería y llamados a la acción para solicitar presupuesto.",
+
+        resultado:
+            "Santucho Producciones cuenta con una presencia digital profesional que refleja la calidad de su trabajo y centraliza las consultas de nuevos clientes.",
+
+        impacto: [
+            "Imagen de marca alineada a la escala de sus eventos",
+            "Canal directo para pedidos de presupuesto",
+            "Sitio optimizado para celulares, donde llega la mayoría de las consultas",
         ],
     },
 ];

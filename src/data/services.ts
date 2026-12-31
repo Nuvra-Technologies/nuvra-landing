@@ -1,10 +1,7 @@
 import {
     Workflow,
     TrendingUp,
-    Code2,
     Rocket,
-    Settings,
-    Smartphone,
     ShoppingCart,
     PlugZap,
     ShieldCheck,
@@ -40,6 +37,7 @@ export const servicesFull: Service[] = [
     {
       category: "Sistemas",
       title: "Software a medida",
+      slug: "software-a-medida",
       shortDescription:
         "Sistemas diseñados específicamente para los procesos reales de tu empresa.",
       fullDescription:
@@ -61,6 +59,7 @@ export const servicesFull: Service[] = [
     {
       category: "Web",
       title: "Web institucional",
+      slug: "web-institucional",
       shortDescription:
         "Sitios profesionales que transmiten confianza y presencia online.",
       fullDescription:
@@ -82,6 +81,7 @@ export const servicesFull: Service[] = [
     {
       category: "Marketing",
       title: "Landing pages",
+      slug: "landing-pages",
       shortDescription:
         "Páginas enfocadas 100% en conversión y generación de leads.",
       fullDescription:
@@ -103,6 +103,7 @@ export const servicesFull: Service[] = [
     {
       category: "E-commerce",
       title: "Tiendas online",
+      slug: "tiendas-online",
       shortDescription:
         "Vendé tus productos online con una tienda rápida y segura.",
       fullDescription:
@@ -124,6 +125,7 @@ export const servicesFull: Service[] = [
     {
       category: "Integraciones",
       title: "Integraciones y automatizaciones",
+      slug: "integraciones-y-automatizaciones",
       shortDescription:
         "Conectamos tus herramientas para eliminar tareas manuales.",
       fullDescription:
@@ -145,6 +147,7 @@ export const servicesFull: Service[] = [
     {
       category: "Optimización",
       title: "Performance y mejora de sistemas",
+      slug: "performance-y-mejora-de-sistemas",
       shortDescription:
         "Mejoramos velocidad, seguridad y estabilidad de sistemas existentes.",
       fullDescription:
@@ -166,6 +169,7 @@ export const servicesFull: Service[] = [
     {
       category: "Soporte",
       title: "Mantenimiento mensual",
+      slug: "mantenimiento-mensual",
       shortDescription:
         "Soporte técnico continuo para mantener tu sistema sano y actualizado.",
       fullDescription:
